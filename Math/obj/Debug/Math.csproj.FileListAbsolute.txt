@@ -1,0 +1,12 @@
+C:\Users\user\source\repos\Math\bin\Debug\Math.exe.config
+C:\Users\user\source\repos\Math\bin\Debug\Math.exe
+C:\Users\user\source\repos\Math\bin\Debug\Math.pdb
+C:\Users\user\source\repos\Math\obj\Debug\Math.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Math\obj\Debug\Math.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\source\repos\Math\obj\Debug\Math.Form1.resources
+C:\Users\user\source\repos\Math\obj\Debug\Math.frmGame.resources
+C:\Users\user\source\repos\Math\obj\Debug\Math.Properties.Resources.resources
+C:\Users\user\source\repos\Math\obj\Debug\Math.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Math\obj\Debug\Math.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Math\obj\Debug\Math.exe
+C:\Users\user\source\repos\Math\obj\Debug\Math.pdb
